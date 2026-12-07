@@ -30,6 +30,16 @@ references:
   title: De oraculis ethnicorum dissertationes duae
   publisher: Henricus & vidua Theodori Boom
   publisher-place: Amsterdam
+- id: Searle1980
+  type: article-journal
+  author: [{family: Searle, given: John R.}]
+  issued: {date-parts: [[1980]]}
+  title: Minds, brains, and programs
+  container-title: Behavioral and Brain Sciences
+  volume: 3
+  issue: 3
+  page: 417-424
+  DOI: 10.1017/S0140525X00005756
 - id: Weizenbaum1966
   type: article-journal
   author: [{family: Weizenbaum, given: Joseph}]
