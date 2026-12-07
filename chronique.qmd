@@ -402,7 +402,7 @@ We are still listening, Antoine.
 # Acknowledgments {.unnumbered}
 
 ::: {custom-style="Remerciements"}
-I thank Gilbert Saporta for his encouragement and editorial guidance, and the two anonymous reviewers, whose thoughtful comments materially improved the arguments of this article.
+I thank Gilbert Saporta for his encouragement and editorial guidance, and the two anonymous reviewers, whose thoughtful comments materially improved the arguments of this article, and one of whom kindly provided a typeset transcription of Migneret’s pamphlet.
 :::
 
 <!--BIBLIOGRAPHY-->
