@@ -399,6 +399,12 @@ That was his cast of mind: find an interesting thing, share the thing, let the t
 
 We are still listening, Antoine.
 
+# Acknowledgments {.unnumbered}
+
+::: {custom-style="Remerciements"}
+I thank Gilbert Saporta for his encouragement and editorial guidance, and the two anonymous reviewers, whose thoughtful comments materially improved the arguments of this article.
+:::
+
 <!--BIBLIOGRAPHY-->
 
 # Bibliography {.unnumbered}

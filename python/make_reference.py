@@ -181,6 +181,10 @@ st = get("Front matter")
 set_font(st, "Courier New", 10, color="000080")
 para(st, 6, 6, 1.0, J, left=1.0, right=1.0)
 
+# ---- acknowledgments: the journal template's "Remerciements" (6 pt before/after, 1.9 cm left) --
+st = get("Remerciements")
+para(st, 6, 6, 1.2, J, left=1.9)
+
 # ---- tables: thick outer frame, thin inner rules (model in the instructions) ---------------
 try:
     tbl = S["Table"]
