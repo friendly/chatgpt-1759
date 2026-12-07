@@ -47,7 +47,7 @@ Résumé&nbsp;:
 :::
 
 ::: {custom-style="Front matter"}
-En 1759, Pierre-Jean Migneret, professeur de mathématiques et comptable, publie un court pamphlet décrivant une «&nbsp;fabrique de vers&nbsp;»&nbsp;: à partir d’une question, quelques opérations arithmétiques et deux tables permettent de composer un hexamètre latin. Son propos est satirique&nbsp;: les oracles de l’Antiquité n’étaient pas des révélations divines, mais le produit d’une procédure numérique dont les réponses, assez vagues pour convenir à toute issue, ne prouvaient rien. Cette chronique, écrite en hommage à Antoine de Falguerolles (1946-2023), qui m’avait signalé ce texte, suit pas à pas la méthode de Migneret et la compare à l’architecture des grands modèles de langage actuels&nbsp;: découpage en unités, représentation numérique, agrégation, mélange itéré, échantillonnage et table de sous-unités. Le parallèle est structurel et non seulement métaphorique, mais les différences d’échelle, de généralité et d’apprentissage sont décisives. Migneret a démystifié les oracles&nbsp;; savoir si le même argument démystifie ChatGPT reste, comme l’aurait dit Antoine, un exercice laissé au lecteur.
+En 1759, Pierre-Jean Migneret, professeur de mathématiques et comptable, publie un court pamphlet décrivant une «&nbsp;fabrique de vers&nbsp;»&nbsp;: à partir d’une question, quelques opérations arithmétiques et deux tables permettent de composer un hexamètre latin. Son propos est satirique&nbsp;: les oracles de l’Antiquité n’étaient pas des révélations divines, mais le produit d’une procédure numérique dont les réponses, assez vagues pour convenir à toute issue, ne prouvaient rien. Cette chronique, écrite en hommage à Antoine de Falguerolles (1946-2023), qui m’avait signalé ce texte, suit pas à pas la méthode de Migneret et la compare aux étapes des grands modèles de langage actuels&nbsp;: découpage en unités, représentation numérique, agrégation, mélange itéré, échantillonnage et table de sous-unités. Le parallèle tient à la fonction de chaque étape, non à la manière dont elle calcule, et les différences d’échelle, de généralité et d’apprentissage sont décisives. Migneret a démystifié les oracles&nbsp;; savoir si le même argument démystifie ChatGPT reste, comme l’aurait dit Antoine, un exercice laissé au lecteur.
 :::
 
 ::: {custom-style="Front matter"}
@@ -71,7 +71,7 @@ Abstract&nbsp;:
 :::
 
 ::: {custom-style="Front matter"}
-In 1759, Pierre-Jean Migneret, a mathematics teacher and accountant, published a short pamphlet describing a “verse factory”: starting from a question, a few arithmetic operations and two tables produce a Latin hexameter. His aim was satirical: the oracles of antiquity were not divine revelations but the output of a numerical procedure whose answers, vague enough to fit any outcome, proved nothing. This column, written as a tribute to Antoine de Falguerolles (1946-2023), who drew the pamphlet to my attention, follows the steps of Migneret’s method and compares them with the architecture of modern large language models: tokenization, numerical representation, aggregation, iterated mixing, sampling and a stored table of sub-word units. The parallel is structural, not merely metaphorical, but the differences of scale, generality and learning are decisive. Migneret debunked oracles; whether the same argument debunks ChatGPT remains, as Antoine might have said, an exercise left to the reader.
+In 1759, Pierre-Jean Migneret, a mathematics teacher and accountant, published a short pamphlet describing a “verse factory”: starting from a question, a few arithmetic operations and two tables produce a Latin hexameter. His aim was satirical: the oracles of antiquity were not divine revelations but the output of a numerical procedure whose answers, vague enough to fit any outcome, proved nothing. This column, written as a tribute to Antoine de Falguerolles (1946-2023), who drew the pamphlet to my attention, follows the steps of Migneret’s method and compares them with the stages of modern large language models: tokenization, numerical representation, aggregation, iterated mixing, sampling and a stored table of sub-word units. The parallel holds in what each stage does, not in how it computes, and the differences of scale, generality and learning are decisive. Migneret debunked oracles; whether the same argument debunks ChatGPT remains, as Antoine might have said, an exercise left to the reader.
 :::
 
 ::: {custom-style="Front matter"}
@@ -123,6 +123,8 @@ The pagan priests did not invent the oracles. They merely drew them from a numer
 Oracle responses were, in his phrase, *réponses vagues, accommodées à l’alternative de l’événement*, that is, vague answers calibrated to fit either outcome.
 
 This reminds me so much of ELIZA, the most famous early chatbot. Developed by Joseph Weizenbaum at MIT between 1964 and 1967, it simulated conversation using pattern matching and substitution, most famously adopting the persona of a psychotherapist in a script called «&nbsp;DOCTOR&nbsp;» [@Weizenbaum1966].
+
+Migneret also belongs to a longer line of machines that make text by combination. Thirty-three years earlier, Jonathan Swift had satirized one in *Gulliver’s Travels* [-@Swift1726]: the engine of the Academy of Lagado, a frame of words turned by cranks, by which «&nbsp;the most ignorant person, at a reasonable charge, and with a little bodily labour, might write books in philosophy, poetry, politics, laws, mathematics, and theology, without the least assistance from genius or study&nbsp;». In modern times, Christopher Strachey’s love-letter generator, run on the Manchester Mark 1 in 1952 [@Strachey1954], filled a template with words drawn at random. Raymond Queneau’s *Cent mille milliards de poèmes* [-@Queneau1961] lets the reader assemble 10^14^ sonnets from ten, line by line. In computing terms, Migneret’s Oracle is a hash function feeding a template, a closer kin to these than to a transformer.
 
 Migneret is doing Enlightenment demystification in the tradition of Antonius van Dale’s *De oraculis ethnicorum* [-@VanDale1683] and Bernard Le Bovier de Fontenelle’s *Histoire des oracles* [-@Fontenelle1687], which made van Dale’s argument popular in French. Both had argued that the oracles were the work not of demons but of fraudulent priests. Migneret, who names them both, takes a third position, tongue in cheek: he titles his opening section a *Moyenne proportionnelle* (a mean proportional) between the two histories. The oracles, he says, came neither from demons nor from scheming priests, but from *une combinaison mathématique de toutes les réponses qui peuvent avoir rapport aux souhaits des hommes*: a mathematical combination of all the answers that could bear on human wishes. In other words, a mechanism for producing replies to prompts without knowing anything of substance. Was this ChatGPT v0.1?
 
@@ -222,7 +224,7 @@ By this point, whatever the question meant has been completely discarded. «&nbs
 
 Eight rounds of mixing. Each row is computed from its predecessor, so a change in a word ripples toward the tip: the tip depends on all nine words, but the last digit of row *r* only on the last *r* of them. Step 3 discarded the question’s meaning; Step 4 scrambles the arithmetic residue too. A numerical magic trick.
 
-Modern deep learning does something structurally similar. In a transformer [@Vaswani2017], each layer mixes information across all positions through attention, progressively entangling the original tokens until the output is a function of the entire input. Migneret’s triangle is a pocket-sized version of the same intuition: iterate a simple mixing operation until each output depends on many of the inputs.
+Modern deep learning does something similar in spirit. In a transformer [@Vaswani2017], each layer mixes information across all positions through attention, progressively entangling the original tokens until the output is a function of the entire input. Migneret’s triangle is a pocket-sized version of the same intuition: iterate a simple mixing operation until each output depends on many of the inputs.
 
 ::: {custom-style="Titre illustration"}
 Figure 2: The letter-sum table and the mod-9 triangle worked out in the pamphlet
@@ -302,23 +304,23 @@ their computer screen.
 
 # The parallel with large language models
 
-Here is where this gets interesting: the parallel to modern LLMs is hard to dismiss. Step by step, Migneret’s system maps onto what modern language models do, not metaphorically but structurally. Both take natural language in, convert it to numbers, transform those numbers through several layers of arithmetic, and look up the result in a pre-assembled table. The differences are real, and we will get to them. But first, the resemblance (Table 3).
+Here is where this gets interesting: the parallel to modern LLMs is hard to dismiss. Step by step, Migneret’s system maps onto what modern language models do: not in how each step computes, but in the job each step does. Both take natural language in, convert it to numbers, transform those numbers through several rounds of arithmetic, and use the result to choose words from a stored vocabulary. The differences are real, and Table 3 sets them beside the resemblance.
 
 ::: {custom-style="Titre illustration"}
 Table 3: Migneret’s Oracle and a modern LLM, step by step
 :::
 
-| Migneret (1759) | Modern LLM |
-|:-------------------------------|:-------------------------------|
-| Reword the question in nine words | Tokenization and prompt formatting |
-| Letter → number table | Token embeddings |
-| Word sums | Weighted feature aggregation |
-| Triangle of mod-9 operations | Layer-by-layer transformation |
-| Six edge digits of the triangle select the words | Sampling from the output distribution |
-| Letter and digram look-up table | Learned weight matrix |
+| Migneret (1759) | Modern LLM | Where the analogy stops |
+|:----------------------|:----------------------|:----------------------------------------------------|
+| Reword the question in nine words | Tokenization and prompt formatting | Exactly nine words, versus text of any length |
+| Letter → number table | Token embeddings | One fixed integer per letter is closer to a token ID; embeddings are learned vectors |
+| Word sums | Attention (weighted aggregation) | Equal weights, and letter order is lost (anagrams score alike); attention weights are computed from the input |
+| Triangle of mod-9 operations | Layer-by-layer transformation | The triangle is linear, so its eight rows reduce to a single step; LLM layers are not linear |
+| Six edge digits select the words | Sampling from the output distribution | All six words are fixed at once; an LLM picks each token in light of the ones before |
+| Letter and digram look-up table | Learned weight matrices | Migneret’s table holds the answers; an LLM’s weights help compute them |
 
 ::: {custom-style="Légende illustration"}
-Reading note: each row pairs a step of the Oracle with the operation of an LLM that plays the same structural role.
+Reading note: each row pairs a step of the Oracle with the part of an LLM that does the same job; the third column says where the resemblance stops.
 :::
 
 ::: {custom-style="Crédits illustration"}
@@ -329,15 +331,15 @@ The steps involve:
 
 * Input normalization. Before either system does anything, it imposes structure on raw input. Migneret requires exactly nine words; an LLM tokenizes the prompt (splitting words into subword units) and formats it according to a template. Neither processes language as-is: both demand that it arrive in a specific form first.
 
-* Symbol to number. Both convert discrete symbols to numbers as their first real operation. Migneret’s *Table alphabéti-numérique* assigns one integer per letter. An LLM’s embedding layer assigns one high-dimensional vector per token: hundreds or thousands of numbers rather than one. The dimensionality differs by orders of magnitude; the operation is the same.
+* Symbol to number. Both convert discrete symbols to numbers as their first real operation. Migneret’s *Table alphabéti-numérique* assigns one integer per letter, which is closer to a tokenizer’s ID numbers than to an embedding. An LLM goes a step further, replacing each ID with a learned vector of hundreds or thousands of numbers.
 
-* Aggregation. Both combine those numbers into a summary representation per unit. Migneret adds the letter values within each word. LLMs compute weighted sums across token embeddings using learned attention weights. Migneret’s weights are all equal (plain addition); an LLM’s are learned from data. But the category of operation, aggregating component values into a single score, is identical.
+* Aggregation. Both combine those numbers into a summary representation per unit. Migneret adds the letter values within each word. LLMs compute weighted sums across token embeddings, using attention weights. Migneret’s weights are all equal, and his sums ignore the order of letters: an anagram scores the same as the word. An LLM’s attention weights are computed afresh for each input, by matrices learned from data.
 
-* Iterated mixing. Both run the aggregated values through multiple rounds of transformation. Migneret’s triangle applies the same mod-9 operation eight times, row by row, until the original structure is thoroughly scrambled. An LLM passes representations through dozens or hundreds of transformer layers, each mixing information across all positions. The depth differs enormously; the principle, iterating until the output is a complex function of the entire input, does not.
+* Iterated mixing. Both run the aggregated values through multiple rounds of transformation. Migneret’s triangle applies the same mod-9 operation eight times, row by row, until the original structure is thoroughly scrambled. An LLM passes representations through dozens or hundreds of transformer layers, each mixing information across all positions. But the resemblance is thinner than it looks. Each row of the triangle is a linear operation, so the eight rows together amount to a single one: stacking them adds nothing that one step could not do. What gives an LLM’s depth its power is the non-linearity between layers, which Migneret’s triangle lacks.
 
-* Index look-up. Both reduce their transformed representation to a set of indices into a table of outputs. Migneret reads six digits from the edge of the triangle, each of which picks one of nine words for its position; an LLM computes a probability distribution over its vocabulary and samples a token. Migneret’s look-up is deterministic; an LLM’s introduces controlled randomness (temperature). But the logical structure, transforming the input into a pointer and using the pointer to select an output, is the same.
+* Index look-up. Both reduce their transformed representation to a set of indices into a table of outputs. Migneret reads six digits from the edge of the triangle, each of which picks one of nine words for its position; an LLM computes a probability distribution over its vocabulary and samples one token at a time, each choice feeding into the next. Migneret’s look-up is deterministic; an LLM’s introduces controlled randomness (temperature). What they share is the final move: turning numbers into a choice from a fixed vocabulary.
 
-* The table itself. In Migneret, the stored “knowledge” is a table of individual letters and letter pairs, hand-crafted so that whatever combination the arithmetic produces assembles into a plausible Latin hexameter. In an LLM, the weight matrices play the same role: a static structure, assembled in advance, that maps indices to outputs. The sub-word units in Migneret’s table (single letters plus digrams like *qu*, *ra*, *te*, *di*, *ci*) are loosely analogous to byte-pair encoding, or BPE [@Sennrich2016], the tokenization scheme used by GPT-2 and its successors, which also stores a vocabulary of characters and common letter sequences and assembles output by concatenating them; the resemblance is structural rather than mechanistic, since Migneret’s digrams were hand-picked for euphony and meter, while BPE’s are induced automatically from corpus statistics. Migneret compiled his tables by hand: 23 letter values and the 54 words of Table 2, fewer than a hundred entries in all. An LLM’s was assembled by training on trillions of words of digitized text, and is stored in hundreds of billions of parameters, or more: 10^11^ to 10^12^ numbers. Counted as stored values that shape the output, the scale differs by nine or ten orders of magnitude. The parts play the same roles; how they compute is another matter.
+* The table itself. In Migneret, the stored “knowledge” is a table of individual letters and letter pairs, hand-crafted so that whatever combination the arithmetic produces assembles into a plausible Latin hexameter. In an LLM, the nearest counterpart is the learned weight matrices, with one essential difference: Migneret’s table holds the answers, while an LLM’s weights take part in computing them. The sub-word units in Migneret’s table (single letters plus digrams like *qu*, *ra*, *te*, *di*, *ci*) are loosely analogous to byte-pair encoding, or BPE [@Sennrich2016], the tokenization scheme used by GPT-2 and its successors, which also stores a vocabulary of characters and common letter sequences and assembles output by concatenating them; the resemblance is one of design rather than mechanism, since Migneret’s digrams were hand-picked for euphony and meter, while BPE’s are induced automatically from corpus statistics. Migneret compiled his tables by hand: 23 letter values and the 54 words of Table 2, fewer than a hundred entries in all. An LLM’s was assembled by training on trillions of words of digitized text, and is stored in hundreds of billions of parameters, or more: 10^11^ to 10^12^ numbers. Counted as stored values that shape the output, the scale differs by nine or ten orders of magnitude. The parts play the same roles; how they compute is another matter.
 
 # Then and now
 

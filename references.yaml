@@ -40,6 +40,29 @@ references:
   issue: 3
   page: 417-424
   DOI: 10.1017/S0140525X00005756
+- id: Swift1726
+  type: book
+  author: [{family: Swift, given: Jonathan}]
+  issued: {date-parts: [[1726]]}
+  title: "Travels into several remote nations of the world [Gulliver’s travels]"
+  publisher: Benjamin Motte
+  publisher-place: London
+- id: Strachey1954
+  type: article-journal
+  author: [{family: Strachey, given: Christopher}]
+  issued: {date-parts: [[1954]]}
+  title: The “thinking” machine
+  container-title: Encounter
+  volume: 3
+  issue: 4
+  page: 25-31
+- id: Queneau1961
+  type: book
+  author: [{family: Queneau, given: Raymond}]
+  issued: {date-parts: [[1961]]}
+  title: Cent mille milliards de poèmes
+  publisher: Gallimard
+  publisher-place: Paris
 - id: Weizenbaum1966
   type: article-journal
   author: [{family: Weizenbaum, given: Joseph}]
