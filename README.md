@@ -27,6 +27,8 @@ arithmetic, and a look-up table — and how closely its mechanism maps onto a mo
   - `oracle-modern.R` — the Oracle asked four modern nine-word questions
   - `OracleR-design.md` — design notes: decisions, open questions, what implementing it revealed
 - `images/` — figures used in the chronique and annex
+- `migneret_1759.pdf` — Migneret's 1759 pamphlet, transcribed and typeset in LaTeX from the
+  IRIS-LILLIAD (Université de Lille) scans; the chronique's reference to the pamphlet links here
 - `references.yaml`, `references.bib` — bibliography data
 - `assets/` — `apa7.csl`, `apa7-notes.csl` (the two citation styles) and `nosuppress.lua` (a Pandoc
   filter needed by the footnotes variant)

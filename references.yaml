@@ -6,7 +6,16 @@ references:
   title: "Invention d'une manufacture et fabrique de vers, au petit métier, ou l'art de versifier par les seules règles du calcul numérique"
   publisher: Arkstée & Merkus
   publisher-place: Amsterdam
-  URL: https://friendly.github.io/papers/Migneret1759.pdf
+  URL: https://github.com/friendly/chatgpt-1759/blob/main/migneret_1759.pdf
+- id: Migneret1798
+  type: book
+  author: [{family: Migneret, given: Pierre-Jean}]
+  issued: {date-parts: [[1798]]}
+  title: "La science des jeunes négocians et teneurs de livres, ou cours complet d'instructions élémentaires sur les opérations du commerce en marchandises et banque"
+  number-of-volumes: 2
+  publisher: Richard, Caille et Ravier
+  publisher-place: Paris
+  URL: https://catalogue.bnf.fr/ark:/12148/cb309456447
 - id: Fontenelle1687
   type: book
   author: [{family: Fontenelle, given: "B. L. B.", dropping-particle: de}]
@@ -14,6 +23,13 @@ references:
   title: Histoire des oracles
   publisher: Les Classiques des sciences sociales
   URL: https://classiques.uqam.ca/classiques/fontenelle_bernard_de/histoire_des_oracles/Histoire_des_oracles.pdf
+- id: VanDale1683
+  type: book
+  author: [{family: Dale, given: Antonius, non-dropping-particle: van}]
+  issued: {date-parts: [[1683]]}
+  title: De oraculis ethnicorum dissertationes duae
+  publisher: Henricus & vidua Theodori Boom
+  publisher-place: Amsterdam
 - id: Weizenbaum1966
   type: article-journal
   author: [{family: Weizenbaum, given: Joseph}]

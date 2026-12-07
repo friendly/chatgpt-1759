@@ -11,12 +11,17 @@
 
 # Build outputs kept only for visual checking, not the deliverable (see build.py)
 *.pdf
+# ...except the typeset transcription of Migneret's pamphlet, which the references link to
+!migneret_1759.pdf
 
 # The original blog post lives elsewhere (see README); not part of this repo
 index.qmd
 
 # Private notes, correspondence and journal materials -- not for the public repo
 notes/
+
+# Referee reports and the annotated manuscript -- private
+review/
 
 # OS cruft
 Thumbs.db
