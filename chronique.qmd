@@ -268,10 +268,10 @@ Reading note: the *Tabula prima numerica* (top) places numbers in the parts B–
 Credits: Migneret (1759, plate between pp. 54 and 55); scan of the 1759 original (public domain), IRIS-LILLIAD, Université de Lille.
 :::
 
-Since only the six band digits decide the verse, and each position offers exactly nine words, the entire repertoire of the Oracle can be written out: 54 words, laid out below by position and band (Table 3).
+Since only the six band digits decide the verse, and each position offers exactly nine words, the entire repertoire of the Oracle can be written out: 54 words, laid out below by position and band (Table 2).
 
 ::: {custom-style="Titre illustration"}
-Table 3: The 54 words the Oracle can say
+Table 2: The 54 words the Oracle can say
 :::
 
 | Band | I | II | III | IV | V | VI |
@@ -302,10 +302,10 @@ their computer screen.
 
 # The parallel with large language models
 
-Here is where this gets interesting: the parallel to modern LLMs is hard to dismiss. Step by step, Migneret’s system maps onto what modern language models do, not metaphorically but structurally. Both take natural language in, convert it to numbers, transform those numbers through several layers of arithmetic, and look up the result in a pre-assembled table. The differences are real, and we will get to them. But first, the resemblance (Table 2).
+Here is where this gets interesting: the parallel to modern LLMs is hard to dismiss. Step by step, Migneret’s system maps onto what modern language models do, not metaphorically but structurally. Both take natural language in, convert it to numbers, transform those numbers through several layers of arithmetic, and look up the result in a pre-assembled table. The differences are real, and we will get to them. But first, the resemblance (Table 3).
 
 ::: {custom-style="Titre illustration"}
-Table 2: Migneret’s Oracle and a modern LLM, step by step
+Table 3: Migneret’s Oracle and a modern LLM, step by step
 :::
 
 | Migneret (1759) | Modern LLM |
@@ -337,7 +337,7 @@ The steps involve:
 
 * Index look-up. Both reduce their transformed representation to a set of indices into a table of outputs. Migneret reads six digits from the edge of the triangle, each of which picks one of nine words for its position; an LLM computes a probability distribution over its vocabulary and samples a token. Migneret’s look-up is deterministic; an LLM’s introduces controlled randomness (temperature). But the logical structure, transforming the input into a pointer and using the pointer to select an output, is the same.
 
-* The table itself. In Migneret, the stored “knowledge” is a table of individual letters and letter pairs, hand-crafted so that whatever combination the arithmetic produces assembles into a plausible Latin hexameter. In an LLM, the weight matrices play the same role: a static structure, assembled in advance, that maps indices to outputs. The sub-word units in Migneret’s table (single letters plus digrams like *qu*, *ra*, *te*, *di*, *ci*) are loosely analogous to byte-pair encoding, or BPE [@Sennrich2016], the tokenization scheme used by GPT-2 and its successors, which also stores a vocabulary of characters and common letter sequences and assembles output by concatenating them; the resemblance is structural rather than mechanistic, since Migneret’s digrams were hand-picked for euphony and meter, while BPE’s are induced automatically from corpus statistics. Migneret compiled his tables by hand: 23 letter values and the 54 words of Table 3, fewer than a hundred entries in all. An LLM’s was assembled by training on trillions of words of digitized text, and is stored in hundreds of billions of parameters, or more: 10^11^ to 10^12^ numbers. Counted as stored values that shape the output, the scale differs by nine or ten orders of magnitude. The parts play the same roles; how they compute is another matter.
+* The table itself. In Migneret, the stored “knowledge” is a table of individual letters and letter pairs, hand-crafted so that whatever combination the arithmetic produces assembles into a plausible Latin hexameter. In an LLM, the weight matrices play the same role: a static structure, assembled in advance, that maps indices to outputs. The sub-word units in Migneret’s table (single letters plus digrams like *qu*, *ra*, *te*, *di*, *ci*) are loosely analogous to byte-pair encoding, or BPE [@Sennrich2016], the tokenization scheme used by GPT-2 and its successors, which also stores a vocabulary of characters and common letter sequences and assembles output by concatenating them; the resemblance is structural rather than mechanistic, since Migneret’s digrams were hand-picked for euphony and meter, while BPE’s are induced automatically from corpus statistics. Migneret compiled his tables by hand: 23 letter values and the 54 words of Table 2, fewer than a hundred entries in all. An LLM’s was assembled by training on trillions of words of digitized text, and is stored in hundreds of billions of parameters, or more: 10^11^ to 10^12^ numbers. Counted as stored values that shape the output, the scale differs by nine or ten orders of magnitude. The parts play the same roles; how they compute is another matter.
 
 # Then and now
 
@@ -379,7 +379,7 @@ While doing this, I had the idea that it would be lovely to show this work to An
 
 ::: {custom-style="Block Text"}
 *Ista equidem licite promittit talia cœlum.*\
-“Behold, heaven indeed promises such permitted things.”
+“Heaven indeed rightly promises such things as those.”
 :::
 
 A question that keeps philosophers up at night gets exactly the same machinery as a marriage proposal: a letter table and an arithmetic triangle with code functions performing the steps.
