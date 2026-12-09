@@ -1,11 +1,15 @@
-"""Build the two Word versions of the chronique and check the journal's limits.
+"""Build the Word version of the chronique (and the Annex) and check the journal's limits.
 
-    python build.py          # render both .docx
+    python build.py          # render the .docx files
     python build.py --pdf    # also export PDFs through Microsoft Word (for visual checks)
 
 Outputs
     chronique_bibliography.docx  author-date citations + Bibliography section (journal standard, APA 7)
-    chronique_footnotes.docx     every source as a footnote (full reference at first citation, short after)
+    Annex.docx                   repository documentation, not submitted
+
+The editor chose references at the end (2026-10-02), so the former footnotes variant was dropped
+(2026-12-07). It can be recovered from git history: build.py, assets/apa7-notes.csl,
+assets/nosuppress.lua, python/make_notes_csl.py.
 """
 import re
 import shutil
@@ -21,13 +25,10 @@ HERE = Path(__file__).parent
 SRC = HERE / "chronique.qmd"
 text = SRC.read_text(encoding="utf-8")
 
-BIB_BLOCK = re.compile(r"<!--BIBLIOGRAPHY-->.*?<!--/BIBLIOGRAPHY-->\n?", re.S)
 MARKERS = re.compile(r"<!--/?BIBLIOGRAPHY-->\n?")
 
 variants = {
     "bibliography": MARKERS.sub("", text),
-    "footnotes": BIB_BLOCK.sub("", text).replace(
-        "csl: assets/apa7.csl", "csl: assets/apa7-notes.csl\nfilters:\n  - assets/nosuppress.lua"),
 }
 
 def postprocess(path):
@@ -55,7 +56,7 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmpdir:
     work = Path(tmpdir)
     for f in ("references.yaml", "reference.docx", "Annex.qmd"):
         shutil.copy(HERE / f, work / f)
-    shutil.copytree(HERE / "assets", work / "assets")  # apa7.csl, apa7-notes.csl, nosuppress.lua
+    shutil.copytree(HERE / "assets", work / "assets")  # apa7.csl
     shutil.copy(HERE / "R" / "oracle.R", work / "oracle.R")  # Annex.qmd sources it as a flat sibling
     shutil.copytree(HERE / "images", work / "images")
     for name, body in variants.items():

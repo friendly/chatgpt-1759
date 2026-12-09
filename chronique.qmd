@@ -13,9 +13,8 @@ format:
 
 <!--
   Source for the Statistique et Société submission (chronique).
-  Build both Word versions with:  python build.py
+  Build the Word version with:  python build.py
     - chronique_bibliography.docx : author-date citations + "Bibliography" section (journal standard, APA 7)
-    - chronique_footnotes.docx    : all sources as footnotes, no Bibliography section
   Front-matter blocks use custom-style names defined in reference.docx (python/make_reference.py).
   build.py post-processes the .docx: page break before the Introduction, heading numbers "1 " not "1. ".
   Quotation marks: « » (with no-break spaces) for quotations, “ ” inside a quotation.

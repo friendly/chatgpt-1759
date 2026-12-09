@@ -16,7 +16,7 @@ arithmetic, and a look-up table — and how closely its mechanism maps onto a mo
 ## Contents
 
 - `chronique.qmd` — Quarto source for the chronique, as submitted (references listed at the end,
-  per the journal's choice). `build.py` also renders a footnotes variant, not submitted.
+  per the journal's choice); `build.py` renders it to `chronique_bibliography.docx`.
 - `Annex.qmd` — an executable companion document that sources `R/oracle.R` and shows what it does
   (the two examples from the pamphlet, the 54 words the Oracle can say, and how the design was
   found by implementing it), without reprinting the program itself. Not submitted to the journal —
@@ -31,13 +31,11 @@ arithmetic, and a look-up table — and how closely its mechanism maps onto a mo
   scans, transcribed to LaTeX with loving care for the style of Migneret's original by an anonymous
   reviewer, with much gratitude. The chronique's reference to the pamphlet links here.
 - `references.yaml`, `references.bib` — bibliography data
-- `assets/` — `apa7.csl`, `apa7-notes.csl` (the two citation styles) and `nosuppress.lua` (a Pandoc
-  filter needed by the footnotes variant)
+- `assets/` — `apa7.csl`, the citation style
 - `reference.docx` — Word style sheet used when rendering to `.docx`, built by
   `python/make_reference.py`
 - `python/` — one-off generator scripts, not part of the build: `make_reference.py` (rebuilds
-  `reference.docx`) and `make_notes_csl.py` (rederives `assets/apa7-notes.csl` from
-  `assets/apa7.csl`). Run from the repo root, e.g. `python python/make_reference.py`.
+  `reference.docx`). Run from the repo root, e.g. `python python/make_reference.py`.
 
 ## Running the R code
 
