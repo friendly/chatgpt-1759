@@ -1,0 +1,39 @@
+This repository uses two licenses, one for code and one for text.
+
+Code: the R scripts in R/, build.py and python/ are released under the MIT License (below).
+
+Text: the chronique (chronique.qmd and the documents built from it), the companion document
+(Annex.qmd, Annex.md, Annex.docx, Annex.pdf), R/OracleR-design.md and README.md are released under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Not covered by either license:
+  - migneret_1759.pdf: Migneret's 1759 text is in the public domain; the typeset transcription is
+    the work of an anonymous reviewer.
+  - images/: reproductions of the pamphlet from the IRIS-LILLIAD scans (Université de Lille).
+  - assets/apa7.csl: the Citation Style Language style, under its own license (CC BY-SA 3.0),
+    stated in the file.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Michael Friendly
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

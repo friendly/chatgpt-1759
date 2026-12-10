@@ -5,7 +5,7 @@
 
 Outputs
     chronique_bibliography.docx  author-date citations + Bibliography section (journal standard, APA 7)
-    Annex.docx                   repository documentation, not submitted
+    Annex.docx, Annex.md         repository documentation, not submitted (Annex.md is what GitHub displays)
 
 The editor chose references at the end (2026-10-02), so the former footnotes variant was dropped
 (2026-12-07). It can be recovered from git history: build.py, assets/apa7-notes.csl,
@@ -57,7 +57,7 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmpdir:
     for f in ("references.yaml", "reference.docx", "Annex.qmd"):
         shutil.copy(HERE / f, work / f)
     shutil.copytree(HERE / "assets", work / "assets")  # apa7.csl
-    shutil.copy(HERE / "R" / "oracle.R", work / "oracle.R")  # Annex.qmd sources it as a flat sibling
+    shutil.copytree(HERE / "R", work / "R")  # Annex.qmd sources R/oracle.R, as a reader would from the repo root
     shutil.copytree(HERE / "images", work / "images")
     for name, body in variants.items():
         (work / f"_build_{name}.qmd").write_text(body, encoding="utf-8")
@@ -77,6 +77,10 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmpdir:
             tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
     d.save(str(out))
     print("-> Annex.docx")
+    # the same document as GitHub Markdown, so the repository shows it as a readable page
+    subprocess.run(["quarto", "render", "Annex.qmd", "--to", "gfm"], cwd=work, check=True)
+    shutil.copy(work / "Annex.md", HERE / "Annex.md")
+    print("-> Annex.md")
 
 
 # ---- journal limits ------------------------------------------------------------------------

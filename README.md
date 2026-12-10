@@ -17,10 +17,11 @@ arithmetic, and a look-up table — and how closely its mechanism maps onto a mo
 
 - `chronique.qmd` — Quarto source for the chronique, as submitted (references listed at the end,
   per the journal's choice); `build.py` renders it to `chronique_bibliography.docx`.
-- `Annex.qmd` — an executable companion document that sources `R/oracle.R` and shows what it does
-  (the two examples from the pamphlet, the 54 words the Oracle can say, and how the design was
-  found by implementing it), without reprinting the program itself. Not submitted to the journal —
-  kept here as documentation, since the chronique links to this repository instead of an annex.
+- **[`Annex.md`](Annex.md)** — *Migneret's Oracle in R*, a companion document that runs
+  `R/oracle.R` and shows what it does (the two examples from the pamphlet, the 54 words the Oracle
+  can say, and how the design was found by implementing it), without reprinting the program
+  itself. Start here. Also as [`Annex.pdf`](Annex.pdf) and `Annex.docx`; the source is `Annex.qmd`.
+  Not submitted to the journal: the editors chose a link to this repository instead of an annex.
 - `R/` — the standalone, runnable implementation
   - `oracle.R` — Migneret's six-step procedure, base R (~220 lines)
   - `oracle-tests.R` — 40 checks against the worked examples printed in the pamphlet
@@ -39,12 +40,27 @@ arithmetic, and a look-up table — and how closely its mechanism maps onto a mo
 
 ## Running the R code
 
-Each script in `R/` is self-contained. Open `chatgpt-1759.Rproj` in RStudio first so relative
-paths resolve correctly, then source any script directly, e.g. `Rscript R/oracle-modern.R`.
+The scripts need only base R. Work from the repository's top folder (in RStudio, open
+`chatgpt-1759.Rproj`), then:
+
+```r
+source("R/oracle.R", encoding = "UTF-8")
+Oracle("Celui que j'aime deviendra-t-il cette année mon époux ?")
+
+source("R/oracle-tests.R")    # the 40 checks against the pamphlet
+source("R/oracle-modern.R")   # four modern questions
+```
+
+From a terminal, `Rscript R/oracle-tests.R` and `Rscript R/oracle-modern.R` work from any folder.
 
 ## Rebuilding the chronique
 
 ```
-python build.py          # both Word versions + the Annex
-python build.py --pdf    # also export PDFs (via Word) for a visual check
+python build.py          # chronique_bibliography.docx, Annex.docx and Annex.md
+python build.py --pdf    # also export PDFs through Word (Annex.pdf is kept in the repo)
 ```
+
+## License
+
+Code under the MIT License; text under CC BY 4.0. The pamphlet transcription and the images of the
+pamphlet are not covered. See [`LICENSE`](LICENSE).

@@ -8,6 +8,8 @@ format:
     reference-doc: reference.docx
     number-sections: false
     keep-md: false
+  gfm:
+    output-file: Annex.md
 execute:
   echo: true
   warning: false
@@ -18,32 +20,41 @@ execute:
   committee decision: no annex, just a link to the GitHub repository from the chronique itself). Kept
   here as documentation in that repository: https://github.com/friendly/chatgpt-1759.
   Executable Quarto document: it sources oracle.R and runs it, so the output shown is the program's own.
-  Build with:  python build.py   (renders in a temp folder and writes Annex.docx)
+  Build with:  python build.py   (renders in a temp folder and writes Annex.docx and Annex.md, the
+  version GitHub displays); python build.py --pdf also writes Annex.pdf
   Not included here on purpose: the program itself (oracle.R) and its tests (oracle-tests.R) stay separate files.
 -->
 
+::: {.content-visible when-format="docx"}
 ::: {custom-style="Titre article"}
-Annex 1. Migneret’s Oracle in R
+Migneret’s Oracle in R
 :::
 
 ::: {custom-style="Sous-titre article"}
-Companion to “ChatGPT, édition 1759”
+A companion to “ChatGPT, édition 1759”
 :::
 
 ::: {custom-style="Auteur"}
 Michael Friendly
 :::
+:::
+
+::: {.content-visible when-format="markdown"}
+# Migneret’s Oracle in R
+
+*A companion to “ChatGPT, édition 1759”*, by Michael Friendly
+:::
 
 ## What this is
 
-The column describes the procedure in Migneret’s pamphlet [-@Migneret1759] by which a question of nine words yields a Latin hexameter. This annex presents a short R program that carries out that procedure, and shows what it does. The program is a separate file, `oracle.R` (about 220 lines of base R, including the two tables of the pamphlet), and comes with `oracle-tests.R`, a set of 40 checks against the worked examples printed in the pamphlet. It is meant to be read as a transcription of Migneret’s instructions into code: each step of the column is a small function, and `Oracle()` chains them.
+The column describes the procedure in Migneret’s pamphlet [-@Migneret1759] by which a question of nine words yields a Latin hexameter. This document presents a short R program that carries out that procedure, and shows what it does. The program is a separate file, `oracle.R` (about 220 lines of base R, including the two tables of the pamphlet), and comes with `oracle-tests.R`, a set of 40 checks against the worked examples printed in the pamphlet. It is meant to be read as a transcription of Migneret’s instructions into code: each step of the column is a small function, and `Oracle()` chains them.
 
-The files are available from a public GitHub repository, <https://github.com/friendly/chatgpt-1759>, in its `R/` folder: `oracle.R`, `oracle-tests.R`, and `oracle-modern.R` (the Oracle asked four modern questions, referred to in the column). Download the repository, or save the files individually from there.
+The files are in the `R/` folder of the public GitHub repository <https://github.com/friendly/chatgpt-1759>: `oracle.R`, `oracle-tests.R`, and `oracle-modern.R` (the Oracle asked four modern questions, referred to in the column). Download or clone the repository and work from its top folder; in RStudio, opening `chatgpt-1759.Rproj` does this.
 
-To use it, source the file and ask a question. The `encoding` argument matters on systems where R does not read files as UTF-8 by default.
+To use it, source the program and ask a question. The `encoding` argument matters on systems where R does not read files as UTF-8 by default.
 
 ```{r}
-source("oracle.R", encoding = "UTF-8")
+source("R/oracle.R", encoding = "UTF-8")
 ```
 
 ```{r, include = FALSE}

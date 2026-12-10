@@ -1,4 +1,5 @@
-# Tests for oracle.R.  Run from anywhere:  Rscript oracle-tests.R
+# Tests for oracle.R.  Run from anywhere (Rscript R/oracle-tests.R), or source("R/oracle-tests.R")
+# from the repo root, e.g. in RStudio with chatgpt-1759.Rproj open.
 # Expected values come from the pamphlet itself (seen on the scan), not from the code:
 #   p. 20-21  four example questions, each reduced to nine words
 #   p. 25     the worked example (nine sums), + the key and triangle (verified by hand)
@@ -9,7 +10,7 @@
 
 args <- commandArgs(FALSE)
 here <- dirname(sub("^--file=", "", args[grep("^--file=", args)]))
-if (length(here) == 0) here <- "."
+if (length(here) == 0) here <- if (file.exists("R/oracle.R")) "R" else "."  # source()d from the repo root
 source(file.path(here, "oracle.R"), encoding = "UTF-8")
 
 n_fail <- 0

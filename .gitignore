@@ -13,6 +13,8 @@
 *.pdf
 # ...except the typeset transcription of Migneret's pamphlet, which the references link to
 !migneret_1759.pdf
+# ...and the companion document, for readers who want a printable copy
+!Annex.pdf
 
 # The original blog post lives elsewhere (see README); not part of this repo
 index.qmd

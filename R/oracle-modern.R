@@ -1,4 +1,5 @@
-# Ask Migneret's Oracle a modern question. Run from anywhere: Rscript oracle-modern.R
+# Ask Migneret's Oracle a modern question. Run from anywhere (Rscript R/oracle-modern.R), or
+# source("R/oracle-modern.R") from the repo root, e.g. in RStudio with chatgpt-1759.Rproj open.
 #
 # The Oracle only accepts Migneret's 23-letter 18th-century alphabet (no W), so an English
 # question about a "war" cannot even be typed in; French, like Antoine's own two examples,
@@ -7,7 +8,7 @@
 
 args <- commandArgs(FALSE)
 here <- dirname(sub("^--file=", "", args[grep("^--file=", args)]))
-if (length(here) == 0) here <- "."
+if (length(here) == 0) here <- if (file.exists("R/oracle.R")) "R" else "."  # source()d from the repo root
 source(file.path(here, "oracle.R"), encoding = "UTF-8")
 
 ask <- function(question, gloss) {
